@@ -1,0 +1,147 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyTeam — About</title>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800&family=Nunito:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --teal:#0e4e4a;
+      --teal-dark:#073b3a;
+      --teal-deep:#063737;
+      --muted:#dfeef0;
+      --accent:#f08b8a;
+      --card:#063d3b;
+      --white: #ffffff;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background:var(--teal);
+      color:var(--muted);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    .wrap{max-width:1200px;margin:0 auto}/* Header */
+header{display:flex;align-items:center;justify-content:space-between;padding:36px 48px}
+.logo{font-family:'Raleway';font-weight:800;color:var(--muted);font-size:28px}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:var(--muted);text-decoration:none;opacity:.85}
+.btn-outline{border:2px solid rgba(255,255,255,0.25);padding:8px 18px;border-radius:28px;color:var(--muted);font-weight:600}
+
+/* About hero */
+.hero{display:flex;gap:40px;padding:48px 48px 100px;align-items:flex-start}
+.hero .title{font-family:'Raleway';font-weight:800;color:var(--muted);font-size:64px}
+.hero .desc{max-width:640px;color:rgba(255,255,255,0.85);line-height:1.5}
+
+/* Section separator */
+.deep-band{background:var(--teal-dark);padding:48px 0}
+
+/* Meet directors */
+.section-title{font-family:'Raleway';text-align:center;font-weight:800;font-size:36px;color:var(--muted);margin:16px 0 32px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:1000px;margin:0 auto;padding:32px}
+.card{background:var(--card);padding:36px 20px 56px;border-radius:4px;position:relative;min-height:220px;display:flex;flex-direction:column;align-items:center}
+.avatar{width:88px;height:88px;border-radius:50%;border:6px solid rgba(255,255,255,0.06);overflow:hidden;margin-top:-60px;background:#fff}
+.card h4{margin:18px 0 6px;font-weight:700;color:var(--muted);font-size:16px}
+.card p{margin:0;font-size:12px;color:rgba(255,255,255,0.65)}
+.card .plus{position:absolute;left:50%;transform:translateX(-50%);bottom:-18px;background:var(--accent);width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;border:6px solid rgba(0,0,0,0.06)}
+
+/* Clients */
+.clients{padding:48px 0;text-align:center}
+.clients .logos{display:flex;gap:40px;align-items:center;justify-content:center;filter:grayscale(1) contrast(.9);opacity:.95}
+.clients h3{font-family:'Raleway';font-weight:800;color:var(--muted);font-size:28px;margin-bottom:18px}
+
+/* CTA */
+.cta{background:var(--accent);padding:36px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.cta h2{margin:0;font-family:'Raleway';font-weight:800;color:var(--teal-deep;font-size:36px);font-size:32px;color:var(--teal-deep)}
+.cta .cta-btn{background:transparent;border:2px solid rgba(0,0,0,0.08);padding:10px 20px;border-radius:30px;color:var(--teal-deep);font-weight:700}
+
+footer{background:var(--teal-deep);padding:24px 48px;color:var(--muted);display:flex;align-items:center;justify-content:space-between}
+
+/* Responsive */
+@media (max-width:900px){
+  .cards{grid-template-columns:1fr;max-width:480px}
+  .hero{flex-direction:column;padding:24px}
+  .hero .title{font-size:48px}
+  header{padding:20px}
+  footer{flex-direction:column;gap:12px}
+}
+
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="logo">myteam</div>
+    <nav>
+      <a href="#">home</a>
+      <a href="#">about</a>
+      <a class="btn-outline" href="#">contact us</a>
+    </nav>
+  </header>  <main>
+    <section class="hero wrap" aria-label="About">
+      <h1 class="title">About</h1>
+      <div class="desc">
+        <p>We help companies build dynamic teams made up of top global talent. Using our network of passionate professionals we drive innovation and deliver incredible outcomes. Talented, diverse teams shape the best products and experiences. We'll bring those teams to you.</p>
+      </div>
+    </section><div class="deep-band">
+  <section class="wrap" style="padding:36px 48px 12px;">
+    <h2 class="section-title">Meet the directors</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="avatar">
+          <img src="https://i.pravatar.cc/150?img=32" alt="Nikita" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <h4>Nikita Marks</h4>
+        <p>Founder &amp; CEO</p>
+        <div class="plus">+</div>
+      </div>
+
+      <div class="card">
+        <div class="avatar">
+          <img src="https://i.pravatar.cc/150?img=12" alt="Cristian" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <h4>Cristian Duncan</h4>
+        <p>Co-founder &amp; COO</p>
+        <div class="plus">+</div>
+      </div>
+
+      <div class="card">
+        <div class="avatar">
+          <img src="https://i.pravatar.cc/150?img=47" alt="Cruz" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <h4>Cruz Hamer</h4>
+        <p>Co-founder &amp; CTO</p>
+        <div class="plus">+</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="clients">
+    <div class="wrap">
+      <h3>Some of our clients</h3>
+      <div class="logos">
+        <img src="./80808efa42ed0c5d17494fde69934cd937927bfa.png" alt="verge" height="28">
+        <img src="./66408f3c4ddb64d93ea208689baa8a7f32578519.png" alt="jakarta" height="28">
+        <img src="./f5071d25daf8ccb623d411d3cfef100b514b856a.png" alt="guardian" height="28">
+        <img src="./dcac24c0875489d95418e45479a801592bea4232.png" alt="techradar" height="28">
+        <img src="./71efb3a5e3a53beb2638cdd2d32b1988997f45df.png" alt="gadgets" height="28">
+      </div>
+    </div>
+  </section>
+</div>
+
+<section class="cta wrap" style="margin-top:28px;border-top:6px solid rgba(0,0,0,0.03);">
+  <h2>Ready to get started?</h2>
+  <button class="cta-btn">contact us</button>
+</section>
+
+  </main>  <footer>
+    <div style="font-weight:800;font-family:'Raleway'">myteam</div>
+    <div>© 2025</div>
+  </footer>
+</body>
+</html>
